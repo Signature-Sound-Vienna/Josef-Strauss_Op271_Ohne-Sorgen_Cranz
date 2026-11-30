@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
-   <meiHead>
-      <fileDesc>
-         <titleStmt>
-            <title>Ohne Sorgen</title>
-            <title type="desc"> op. 271</title>
-            <respStmt>
-               <persName role="composer">Josef Strauss</persName>
+<mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="mmd6gqu1" meiversion="5.1">
+   <meiHead xml:id="mraykvi1">
+      <fileDesc xml:id="f9ego5h1">
+         <titleStmt xml:id="t93btrr1">
+            <title xml:id="t8aotz9">Ohne Sorgen</title>
+            <title xml:id="t3uxxal1" type="desc"> op. 271</title>
+            <respStmt xml:id="rhp3pjb">
+               <persName xml:id="phxoyyj1" role="composer">Josef Strauss</persName>
             </respStmt>
          </titleStmt>
-         <pubStmt>
-            <date isodate="2022-10-26" type="encoding-date">2022-10-26</date>
-            <respStmt>
+         <pubStmt xml:id="p49tpwc1">
+            <date xml:id="ddv9d1q1" isodate="2022-10-26" type="encoding-date">2022-10-26</date>
+            <respStmt xml:id="r8ti6t8">
                <persName xml:id="Matthaeus_Pescoller" role="encoder">Matthäus Pescoller</persName>
                <persName xml:id="Werner_Goebl" role="encoder">Werner Goebl</persName>
             </respStmt>
@@ -25,15 +25,15 @@
                <name xml:id="name-1h5u8nu">Verovio</name>
                <p xml:id="p-r768lf">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="affc2x21" enddate="2026-11-25T19:37:35" startdate="2023-07-24T10:15:11" version="1.6.3">
+            <application xml:id="affc2x21" enddate="2026-11-30T10:11:45" startdate="2023-07-24T10:15:11" version="1.6.4">
                <name xml:id="nkmgsqj2">mei-friend</name>
                <p xml:id="pkxsf3x1">First edit by mei-friend 0.9.1, 4 July 2023.</p>
             </application>
          </appInfo>
       </encodingDesc>
    </meiHead>
-   <music>
-      <body>
+   <music xml:id="m6068ze">
+      <body xml:id="bcqk4o3">
          <mdiv xml:id="mj8s9jj">
             <score xml:id="sn8rgpa">
                <scoreDef xml:id="s1ipdsh" ending.rend="top" optimize="false" spacing.staff="20">
@@ -11305,6 +11305,9 @@
                      <section xml:id="Trio-A">
                         <scoreDef xml:id="s1hkqwwt">
                            <meterSig xml:id="ml0gdxq" count="2" unit="4"/>
+                           <staffGrp xml:id="s76753b">
+                              <staffDef xml:id="s7dehhl1" n="13" trans.diat="14" trans.semi="24"/>
+                           </staffGrp>
                         </scoreDef>
                         <measure xml:id="m1erj9fn" n="51">
                            <staff xml:id="s1wz1oxj" n="1">
@@ -15166,6 +15169,11 @@
                         <pb xml:id="p1lyd4px"/>
                      </section>
                      <section xml:id="Trio-B">
+                        <scoreDef xml:id="spnqi6d1">
+                           <staffGrp xml:id="stj3cfk1">
+                              <staffDef xml:id="s57jou7" n="13" trans.diat="0" trans.semi="0"/>
+                           </staffGrp>
+                        </scoreDef>
                         <measure xml:id="m1ywwlfl" n="69" left="rptstart">
                            <staff xml:id="s4ecs2t" n="1">
                               <layer xml:id="l1fa42le" n="1">
@@ -16850,7 +16858,7 @@
                                        <note xml:id="n1g4xgw9" oct="4" pname="c"/>
                                     </chord>
                                  </beam>
-                                 <beam>
+                                 <beam xml:id="bqee6cy2">
                                     <chord xml:id="clcye6h" dur="8" stem.dir="down">
                                        <note xml:id="njortz0" oct="3" pname="g"/>
                                        <note xml:id="n1tpig3o" oct="3" pname="b">
