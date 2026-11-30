@@ -2,18 +2,18 @@
 <?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
-   <meiHead>
-      <fileDesc>
-         <titleStmt>
-            <title>Ohne Sorgen</title>
-            <title type="desc"> op. 271</title>
-            <respStmt>
-               <persName role="composer">Josef Strauss</persName>
+   <meiHead xml:id="mraykvi1">
+      <fileDesc xml:id="f9ego5h1">
+         <titleStmt xml:id="t93btrr1">
+            <title xml:id="t8aotz9">Ohne Sorgen</title>
+            <title xml:id="t3uxxal1" type="desc"> op. 271</title>
+            <respStmt xml:id="rhp3pjb">
+               <persName xml:id="phxoyyj1" role="composer">Josef Strauss</persName>
             </respStmt>
          </titleStmt>
-         <pubStmt>
-            <date isodate="2022-10-26" type="encoding-date">2022-10-26</date>
-            <respStmt>
+         <pubStmt xml:id="p49tpwc1">
+            <date xml:id="ddv9d1q1" isodate="2022-10-26" type="encoding-date">2022-10-26</date>
+            <respStmt xml:id="r8ti6t8">
                <persName xml:id="Matthaeus_Pescoller" role="encoder">Matthäus Pescoller</persName>
                <persName xml:id="Werner_Goebl" role="encoder">Werner Goebl</persName>
             </respStmt>
@@ -25,7 +25,7 @@
                <name xml:id="name-1h5u8nu">Verovio</name>
                <p xml:id="p-r768lf">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="affc2x21" enddate="2026-11-25T19:37:35" startdate="2023-07-24T10:15:11" version="1.6.3">
+            <application xml:id="affc2x21" enddate="2026-11-30T10:11:45" startdate="2023-07-24T10:15:11" version="1.6.4">
                <name xml:id="nkmgsqj2">mei-friend</name>
                <p xml:id="pkxsf3x1">First edit by mei-friend 0.9.1, 4 July 2023.</p>
             </application>
@@ -36,7 +36,7 @@
       <body>
          <mdiv xml:id="mj8s9jj">
             <score xml:id="sn8rgpa">
-               <scoreDef xml:id="s1ipdsh" spacing.staff="20vu" ending.rend="top" optimize="false">
+               <scoreDef xml:id="s1ipdsh" mm="180" spacing.staff="20vu" ending.rend="top" optimize="false">
                   <pgHead xml:id="phkhi471" func="first">
                      <rend xml:id="rul98vn2" halign="center" valign="top" fontsize="300%" fontweight="bold">Ohne Sorgen</rend>
                      <rend xml:id="r92o6rk1" halign="center" fontsize="200%">Polka schnell</rend>
@@ -48,7 +48,7 @@
                         <grpSym xml:id="gp6tby" symbol="bracket" />
                         <staffGrp xml:id="s14rg5v7">
                            <grpSym xml:id="gtl5wc4" symbol="brace" />
-                           <staffDef xml:id="P1" n="1" lines="5" ppq="4" trans.diat="7" trans.semi="12">
+                           <staffDef xml:id="P1" n="1" lines="5" trans.diat="7" trans.semi="12">
                               <label xml:id="li90zzo">Piccolo</label>
                               <labelAbbr xml:id="lwgaxjb">Picc.</labelAbbr>
                               <instrDef xml:id="ibpwtse" midi.channel="0" midi.instrnum="72" midi.volume="78%" />
@@ -56,7 +56,7 @@
                               <keySig xml:id="k12b7krk" sig="0" />
                               <meterSig xml:id="mlvsztk" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P2" n="2" lines="5" ppq="4">
+                           <staffDef xml:id="P2" n="2" lines="5">
                               <label xml:id="lmbcf1w">Flöte</label>
                               <labelAbbr xml:id="lokdqik">Fl.</labelAbbr>
                               <instrDef xml:id="il3icyd" midi.channel="1" midi.instrnum="73" midi.volume="78%" />
@@ -65,7 +65,7 @@
                               <meterSig xml:id="m1959e76" count="2" unit="4" />
                            </staffDef>
                         </staffGrp>
-                        <staffDef xml:id="P3" n="3" lines="5" ppq="4">
+                        <staffDef xml:id="P3" n="3" lines="5">
                            <label xml:id="l1ysz5bh">1., 2. Oboe</label>
                            <labelAbbr xml:id="l65gzoa">1., 2. Ob.</labelAbbr>
                            <instrDef xml:id="idmybxr" midi.channel="2" midi.instrnum="68" midi.volume="78%" />
@@ -75,7 +75,7 @@
                         </staffDef>
                         <staffGrp xml:id="s7tmfbc">
                            <grpSym xml:id="g1eb5hiz" symbol="brace" />
-                           <staffDef xml:id="P4" n="4" lines="5" ppq="4">
+                           <staffDef xml:id="P4" n="4" lines="5">
                               <label xml:id="lo8i2lw">1. Klarinette<lb xml:id="l11tt894" />in C</label>
                               <labelAbbr xml:id="llezy2c">1. Klar.<lb xml:id="l1t4p48k" />in C</labelAbbr>
                               <instrDef xml:id="i1hk7f13" midi.channel="3" midi.instrnum="71" midi.volume="78%" />
@@ -83,7 +83,7 @@
                               <keySig xml:id="k1voh9e3" sig="0" />
                               <meterSig xml:id="mug9eg8" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P5" n="5" lines="5" ppq="4">
+                           <staffDef xml:id="P5" n="5" lines="5">
                               <label xml:id="l1wg4cmd">2. Klarinette<lb xml:id="lyqh8vf" />in C</label>
                               <labelAbbr xml:id="lk4ja6k">2. Klar.<lb xml:id="lhl5vpt" />in C</labelAbbr>
                               <instrDef xml:id="i1onnwjf" midi.channel="4" midi.instrnum="71" midi.volume="78%" />
@@ -92,7 +92,7 @@
                               <meterSig xml:id="mck300q" count="2" unit="4" />
                            </staffDef>
                         </staffGrp>
-                        <staffDef xml:id="P6" n="6" lines="5" ppq="4">
+                        <staffDef xml:id="P6" n="6" lines="5">
                            <label xml:id="l1v659i7">1., 2. Fagott</label>
                            <labelAbbr xml:id="l626yc6">1., 2. Fag.</labelAbbr>
                            <instrDef xml:id="in0ilql" midi.channel="5" midi.instrnum="70" midi.volume="78%" />
@@ -105,7 +105,7 @@
                         <grpSym xml:id="gw5u9r" symbol="bracket" />
                         <staffGrp xml:id="saz2kjd">
                            <grpSym xml:id="g11q5mlg" symbol="brace" />
-                           <staffDef xml:id="P7" n="7" lines="5" ppq="4" trans.diat="-4" trans.semi="-7">
+                           <staffDef xml:id="P7" n="7" lines="5" trans.diat="-4" trans.semi="-7">
                               <label xml:id="l1nu3nwe">1., 2. Horn<lb xml:id="l1gui81s" />in F</label>
                               <labelAbbr xml:id="lbt8ctn">1., 2. Hr.<lb xml:id="l1en4fpf" />in F</labelAbbr>
                               <instrDef xml:id="idv2oba" midi.channel="6" midi.instrnum="60" midi.volume="78%" />
@@ -113,7 +113,7 @@
                               <keySig xml:id="k161pf1d" sig="1s" />
                               <meterSig xml:id="m1mwcois" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P8" n="8" lines="5" ppq="4" trans.diat="-4" trans.semi="-7">
+                           <staffDef xml:id="P8" n="8" lines="5" trans.diat="-4" trans.semi="-7">
                               <label xml:id="l1sf9ckt">3., 4. Horn<lb xml:id="lrgafcv" />in F</label>
                               <labelAbbr xml:id="l1vvbri2">3., 4. Hr.<lb xml:id="lnsah7p" />in F</labelAbbr>
                               <instrDef xml:id="i1afo1wy" midi.channel="8" midi.instrnum="60" midi.volume="78%" />
@@ -124,7 +124,7 @@
                         </staffGrp>
                         <staffGrp xml:id="st1m323">
                            <grpSym xml:id="g1vhk5hz" symbol="brace" />
-                           <staffDef xml:id="P9" n="9" lines="5" ppq="4" trans.diat="-1" trans.semi="-2">
+                           <staffDef xml:id="P9" n="9" lines="5" trans.diat="3" trans.semi="5">
                               <label xml:id="l1wge4dl">1., 2. Trompete<lb xml:id="ltt31zr" />in F</label>
                               <labelAbbr xml:id="ls2udq8">1., 2. Trp.<lb xml:id="l13vrp7b" />in F</labelAbbr>
                               <instrDef xml:id="i1iaaa9a" midi.channel="11" midi.instrnum="56" midi.volume="78%" />
@@ -132,7 +132,7 @@
                               <keySig xml:id="k10wqsgf" sig="1s" />
                               <meterSig xml:id="mii70f6" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P10" n="10" lines="5" ppq="4" trans.diat="3" trans.semi="5">
+                           <staffDef xml:id="P10" n="10" lines="5" trans.diat="3" trans.semi="5">
                               <label xml:id="lrpp521">3., 4. Trompete<lb xml:id="l1xrpba" />in F</label>
                               <labelAbbr xml:id="l1kb3cr9">3., 4. Trp.<lb xml:id="lfrz01x" />in F</labelAbbr>
                               <instrDef xml:id="i4yjd1m" midi.channel="13" midi.instrnum="56" midi.volume="78%" />
@@ -143,7 +143,7 @@
                         </staffGrp>
                         <staffGrp xml:id="s1xae9tx">
                            <grpSym xml:id="g7troo0" symbol="brace" />
-                           <staffDef xml:id="P11" n="11" lines="5" ppq="4">
+                           <staffDef xml:id="P11" n="11" lines="5">
                               <label xml:id="lsu3n1m">1., 2. Posaune</label>
                               <labelAbbr xml:id="l4ogl6h">1., 2. Pos.</labelAbbr>
                               <instrDef xml:id="i1gp8x5v" midi.channel="15" midi.instrnum="57" midi.volume="78%" />
@@ -151,7 +151,7 @@
                               <keySig xml:id="k11z446u" sig="0" />
                               <meterSig xml:id="m11k2rdg" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P12" n="12" lines="5" ppq="4">
+                           <staffDef xml:id="P12" n="12" lines="5">
                               <label xml:id="ladgd0u">3. Posaune,<lb xml:id="l1p5z3j9" />Tuba</label>
                               <labelAbbr xml:id="llbtd81">3. Pos.,<lb xml:id="l17ufylw" />Tb.</labelAbbr>
                               <instrDef xml:id="i1f2u0rp" midi.channel="1" midi.instrnum="58" midi.volume="78%" />
@@ -163,7 +163,7 @@
                      </staffGrp>
                      <staffGrp xml:id="s14qfn71" bar.thru="true">
                         <grpSym xml:id="gn3u121" symbol="bracket" />
-                        <staffDef xml:id="P13" n="13" lines="5" ppq="4">
+                        <staffDef xml:id="P13" n="13" lines="5">
                            <label xml:id="lpto074">Pauken,<lb xml:id="l1ryxmn8" />Glockenspiel,<lb xml:id="l1dekg9i" />große Trommel<lb xml:id="lf4voup" />mit Becken</label>
                            <labelAbbr xml:id="lr3wb5r">Pk.,<lb xml:id="l1nm0agm" />Glsp.,<lb xml:id="l1ssb0l3" />gr. Tr.<lb xml:id="lxd9rxn" />m. Bck.</labelAbbr>
                            <instrDef xml:id="iz4s7ol" midi.channel="2" midi.instrnum="47" midi.volume="78%" />
@@ -171,7 +171,7 @@
                            <keySig xml:id="kf7mcfj" sig="0" />
                            <meterSig xml:id="myz688u" count="2" unit="4" />
                         </staffDef>
-                        <staffDef xml:id="P14" n="14" lines="1" ppq="4">
+                        <staffDef xml:id="P14" n="14" lines="1">
                            <label xml:id="l1biwfpt">Tamburin</label>
                            <labelAbbr xml:id="l1dytnja">Tamb.</labelAbbr>
                            <instrDef xml:id="irm2fyw" midi.channel="9" midi.instrnum="0" midi.volume="78%" />
@@ -179,7 +179,7 @@
                            <keySig xml:id="kqtwif3" sig="0" />
                            <meterSig xml:id="m1ckpzb7" count="2" unit="4" />
                         </staffDef>
-                        <staffDef xml:id="P15" n="15" lines="1" ppq="4">
+                        <staffDef xml:id="P15" n="15" lines="1">
                            <label xml:id="l1s42h18">kleine Trommel</label>
                            <labelAbbr xml:id="l1x29fco">kl. Tr.</labelAbbr>
                            <instrDef xml:id="i1s3whko" midi.channel="9" midi.instrnum="48" midi.volume="78%" />
@@ -192,7 +192,7 @@
                         <grpSym xml:id="gufrw72" symbol="bracket" />
                         <staffGrp xml:id="ssy2m4z">
                            <grpSym xml:id="go1cjl7" symbol="brace" />
-                           <staffDef xml:id="P16" n="16" lines="5" ppq="4">
+                           <staffDef xml:id="P16" n="16" lines="5">
                               <label xml:id="lnr73zb">1. Violine</label>
                               <labelAbbr xml:id="lo4qk9f">1. Vl.</labelAbbr>
                               <instrDef xml:id="iatche7" midi.channel="3" midi.instrnum="48" midi.volume="78%" />
@@ -200,7 +200,7 @@
                               <keySig xml:id="k1urzyo0" sig="0" />
                               <meterSig xml:id="mcx47xt" count="2" unit="4" />
                            </staffDef>
-                           <staffDef xml:id="P17" n="17" lines="5" ppq="4">
+                           <staffDef xml:id="P17" n="17" lines="5">
                               <label xml:id="lu5hhvj">2. Violine</label>
                               <labelAbbr xml:id="l488dak">2. Vl.</labelAbbr>
                               <instrDef xml:id="i9ko64o" midi.channel="6" midi.instrnum="48" midi.volume="78%" />
@@ -209,7 +209,7 @@
                               <meterSig xml:id="mkwozia" count="2" unit="4" />
                            </staffDef>
                         </staffGrp>
-                        <staffDef xml:id="P18" n="18" lines="5" ppq="4">
+                        <staffDef xml:id="P18" n="18" lines="5">
                            <label xml:id="l15yt559">Viola</label>
                            <labelAbbr xml:id="l1xd0xis">Va.</labelAbbr>
                            <instrDef xml:id="ikutols" midi.channel="10" midi.instrnum="48" midi.volume="78%" />
@@ -217,7 +217,7 @@
                            <keySig xml:id="k157s7o6" sig="0" />
                            <meterSig xml:id="mxhsgk5" count="2" unit="4" />
                         </staffDef>
-                        <staffDef xml:id="P19" n="19" lines="5" ppq="4">
+                        <staffDef xml:id="P19" n="19" lines="5">
                            <label xml:id="l1nmzrsv">Violoncello</label>
                            <labelAbbr xml:id="l1xf5vki">Vc.</labelAbbr>
                            <instrDef xml:id="i1qku9n2" midi.channel="13" midi.instrnum="48" midi.volume="78%" />
@@ -225,7 +225,7 @@
                            <keySig xml:id="k1pw9ufp" sig="0" />
                            <meterSig xml:id="mxz3aoc" count="2" unit="4" />
                         </staffDef>
-                        <staffDef xml:id="P20" n="20" lines="5" ppq="4" trans.diat="-7" trans.semi="-12">
+                        <staffDef xml:id="P20" n="20" lines="5" trans.diat="-7" trans.semi="-12">
                            <label xml:id="l7qj6an">Kontrabaß</label>
                            <labelAbbr xml:id="lxzq5tq">Kb.</labelAbbr>
                            <instrDef xml:id="ihod4bg" midi.channel="0" midi.instrnum="43" midi.volume="78%" />
@@ -8017,6 +8017,9 @@
                      <section xml:id="Trio-A">
                         <scoreDef xml:id="s1hkqwwt">
                            <meterSig xml:id="ml0gdxq" count="2" unit="4" />
+                           <staffGrp xml:id="s76753b">
+                              <staffDef xml:id="s7dehhl1" n="13" trans.diat="14" trans.semi="24" />
+                           </staffGrp>
                         </scoreDef>
                         <measure xml:id="m1erj9fn" n="51">
                            <staff xml:id="s1wz1oxj" n="1">
@@ -11878,6 +11881,11 @@
                         <pb xml:id="p1lyd4px" />
                      </section>
                      <section xml:id="Trio-B">
+                        <scoreDef xml:id="spnqi6d1">
+                           <staffGrp xml:id="stj3cfk1">
+                              <staffDef xml:id="s57jou7" n="13" trans.diat="0" trans.semi="0" />
+                           </staffGrp>
+                        </scoreDef>
                         <measure xml:id="m1ywwlfl" left="rptstart" n="69">
                            <staff xml:id="s4ecs2t" n="1">
                               <layer xml:id="l1fa42le" n="1">
@@ -13558,7 +13566,7 @@
                                        <note xml:id="n1g4xgw9" oct="4" pname="c" />
                                     </chord>
                                  </beam>
-                                 <beam xml:id="z1sx2m20">
+                                 <beam xml:id="bqee6cy2">
                                     <chord xml:id="clcye6h" dur="8" stem.dir="down">
                                        <note xml:id="njortz0" oct="3" pname="g" />
                                        <note xml:id="n1tpig3o" oct="3" pname="b">
@@ -14013,6 +14021,11 @@
                         <pb xml:id="prkfvvw" />
                      </section>
                      <section xml:id="Trio-B-rend2">
+                        <scoreDef xml:id="spnqi6d1-rend2">
+                           <staffGrp xml:id="stj3cfk1-rend2">
+                              <staffDef xml:id="s57jou7-rend2" n="13" trans.diat="0" trans.semi="0" />
+                           </staffGrp>
+                        </scoreDef>
                         <measure xml:id="m1ywwlfl-rend2" left="rptstart" n="69">
                            <staff xml:id="s4ecs2t-rend2" n="1">
                               <layer xml:id="l1fa42le-rend2" n="1">
@@ -15693,7 +15706,7 @@
                                        <note xml:id="n1g4xgw9-rend2" corresp="#n1g4xgw9" oct="4" pname="c" />
                                     </chord>
                                  </beam>
-                                 <beam xml:id="z1sx2m20-rend2" corresp="#z1sx2m20">
+                                 <beam xml:id="bqee6cy2-rend2" corresp="#bqee6cy2">
                                     <chord xml:id="clcye6h-rend2" corresp="#clcye6h" dur="8" stem.dir="down">
                                        <note xml:id="njortz0-rend2" corresp="#njortz0" oct="3" pname="g" />
                                        <note xml:id="n1tpig3o-rend2" corresp="#n1tpig3o" oct="3" pname="b">
