@@ -124,7 +124,7 @@
                         </staffGrp>
                         <staffGrp xml:id="st1m323">
                            <grpSym xml:id="g1vhk5hz" symbol="brace"/>
-                           <staffDef xml:id="P9" n="9" lines="5" ppq="4" trans.diat="-1" trans.semi="-2">
+                           <staffDef xml:id="P9" n="9" lines="5" ppq="4" trans.diat="3" trans.semi="5">
                               <label xml:id="l1wge4dl">1., 2. Trompete<lb xml:id="ltt31zr"/>in F</label>
                               <labelAbbr xml:id="ls2udq8">1., 2. Trp.<lb xml:id="l13vrp7b"/>in F</labelAbbr>
                               <instrDef xml:id="i1iaaa9a" midi.channel="11" midi.instrnum="56" midi.volume="78.00%"/>
