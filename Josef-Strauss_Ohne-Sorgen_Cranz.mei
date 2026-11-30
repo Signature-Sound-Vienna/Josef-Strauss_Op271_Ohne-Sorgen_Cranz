@@ -36,7 +36,7 @@
       <body xml:id="bcqk4o3">
          <mdiv xml:id="mj8s9jj">
             <score xml:id="sn8rgpa">
-               <scoreDef xml:id="s1ipdsh" ending.rend="top" optimize="false" spacing.staff="20">
+               <scoreDef xml:id="s1ipdsh" ending.rend="top" optimize="false" spacing.staff="20" mm="180">
                   <pgHead xml:id="phkhi471" func="first">
                      <rend xml:id="rul98vn2" fontsize="300%" fontweight="bold" halign="center" valign="top">Ohne Sorgen</rend>
                      <rend xml:id="r92o6rk1" fontsize="200%" halign="center">Polka schnell</rend>
